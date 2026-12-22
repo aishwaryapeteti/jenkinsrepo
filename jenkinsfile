@@ -19,7 +19,8 @@ pipeline {
         stage('terraform'){
             steps{
                 sh '''
-                    terraform --version
+                    terraform init
+                    terraform plan
                 '''
             }
         }
