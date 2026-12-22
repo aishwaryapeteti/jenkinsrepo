@@ -13,7 +13,7 @@ pipeline {
         booleanParam (name : 'Fail_on_purpose',defaultValue:false,description:'Fail the  build')
     }
     tools {
-        jdk 'jdk-27'
+        jdk 'jdk27'
     }
     stages {
         stage('terraform'){
