@@ -12,7 +12,7 @@ pipeline {
     }
     parameters {
         string (name:'TARGET',defaultValue:'dev',description:'Environment Value')
-        choice (name:'LEVEL',choices : ['quick','full',],description : 'How much to run')
+        choice (name:'LEVEL',choices : ['quick','full'],description : 'How much to run')
         booleanParam (name : 'Fail_on_purpose',defaultValue:false,description:'Fail the  build')
     }
     tools {
